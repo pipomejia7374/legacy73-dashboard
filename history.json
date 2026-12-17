@@ -2,8 +2,8 @@
   "inception_price": 7.7434,
   "max_price": 12.5475,
   "max_date": "2025-10-06",
-  "min_price": 4.1067,
-  "min_date": "2026-12-15",
+  "min_price": 4.0414,
+  "min_date": "2026-12-16",
   "daily": [
     {
       "date": "2026-01-11",
@@ -1882,6 +1882,12 @@
       "schwab": 71092.62,
       "total": 71934.59,
       "share_price": 4.1067
+    },
+    {
+      "date": "2026-12-16",
+      "schwab": 69947.66,
+      "total": 70789.63,
+      "share_price": 4.0414
     }
   ],
   "monthly": [
@@ -2062,8 +2068,8 @@
     },
     {
       "date": "2026-12-01",
-      "total": 73652.93,
-      "share_price": 4.2048
+      "total": 70789.63,
+      "share_price": 4.0414
     }
   ]
 }
