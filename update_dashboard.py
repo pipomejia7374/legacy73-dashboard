@@ -39,8 +39,11 @@ POSITIONS = [
 # ── Fund Parameters ──────────────────────────────────────────────────────────
 TOTAL_SHARES   = 17516.2355001684   # Updated 2026-11-10: +314.4097 Class B (P.Gómez 2nd
                                     # subscription, $2,000 at the 2026-11-09 NAV of $6.361126)
-OTHER_ASSETS   = 841.97             # Regions 0179 balance. MONTHLY ROUTINE: refresh from bank.
-MARGIN_CASH    = -12566.01          # Schwab cash/margin balance (NEGATIVE = debit). Refreshed 2026-11-10.
+OTHER_ASSETS   = 816.97             # Regions 0179 balance. MONTHLY ROUTINE: refresh from bank.
+                                    # 2026-12-18: per the Oct-Nov statement, closing 11/19. Only
+                                    # movement is the $25 monthly fee; December fee not yet posted.
+MARGIN_CASH    = -12689.47          # Schwab cash/margin balance (NEGATIVE = debit). Refreshed 2026-12-17
+                                    # from the live positions page; the -123.46 move is margin interest.
                                     # MONTHLY ROUTINE: refresh from Schwab Positions page
                                     # ("Total cash & cash invest"). Accrues ~-$120/mo interest.
                                     # Omitting this overstated NAV by ~9% (Apr-Sep 2026).
